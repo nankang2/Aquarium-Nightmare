@@ -1277,3 +1277,448 @@ LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
 [2023.04.03-22.54.20:526][173]LogSlate: Window 'BP_FirstPersonCharacter' being destroyed
 [2023.04.03-22.58.22:354][608]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
 [2023.04.03-22.58.22:354][608]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.03-23.00.31:192][886]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2023.04.03-23.00.31:205][886]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Level/basic_structure_Auto1
+[2023.04.03-23.00.31:205][886]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/basic_structure_Auto1AEE2725C4F8203987DF7B1B37EAA692A.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/Autosaves/Game/Level/basic_structure_Auto1.umap'
+[2023.04.03-23.00.31:212][886]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Level/basic_structure' took 0.047
+[2023.04.03-23.00.31:213][886]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.047
+[2023.04.03-23.00.31:213][886]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2023.04.03-23.00.31:273][886]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2023.04.03-23.00.31:273][886]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2023.04.03-23.00.31:292][886]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter_Auto1
+[2023.04.03-23.00.31:294][886]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/BP_FirstPersonCharacter_Auto1AD8A6375496D3587A4307D9C81F24BA4.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/Autosaves/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter_Auto1.uasset'
+[2023.04.03-23.00.31:294][886]LogFileHelpers: Auto-saving content packages took 0.081
+[2023.04.03-23.03.42:117][820]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/david/Documents/Unreal Projects/cs415finalproject/Content/Collections/' because it could not be accessed. Aborting watch request...
+[2023.04.03-23.03.42:117][820]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/david/Documents/Unreal Projects/cs415finalproject/Content/Developers/david/Collections/' because it could not be accessed. Aborting watch request...
+[2023.04.03-23.03.42:244][827]LogDirectoryWatcher: Display: A directory notification failed for 'C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/Collections/' because it could not be accessed. Aborting watch request...
+[2023.04.03-23.03.42:379][835]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.03.59:690][835]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2023.04.03-23.03.59:713][835]LogContentBrowser: Creating deferred item: NewFolder
+[2023.04.03-23.03.59:722][836]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2023.04.03-23.04.04:435][111]LogContentBrowser: Attempting asset rename: NewFolder -> Mesh
+[2023.04.03-23.04.04:436][111]LogContentBrowser: End creating deferred item NewFolder
+[2023.04.03-23.04.14:164][670]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.04.25:654][338]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.04.31:444][662]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2023.04.03-23.04.31:469][662]LogContentBrowser: Creating deferred item: NewFolder
+[2023.04.03-23.04.31:479][663]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2023.04.03-23.04.37:946][ 45]LogContentBrowser: Attempting asset rename: NewFolder -> Blueprints
+[2023.04.03-23.04.37:946][ 45]LogContentBrowser: End creating deferred item NewFolder
+[2023.04.03-23.04.51:283][820]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.05.04:969][623]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.05.11:410][996]LogSlate: Window 'Color Picker' being destroyed
+[2023.04.03-23.05.34:634][320]LogContentBrowser: Attempting asset rename: basic_structure_2 -> MainMap
+[2023.04.03-23.05.34:690][320]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.03-23.05.34:750][320]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.03-23.05.34:758][320]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.03-23.05.34:781][320]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2023.04.03-23.05.34:795][320]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.03-23.05.34:795][320]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMapC856FC974352BBDA1E5F5F9692F33FF5.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.03-23.05.34:808][320]LogFileHelpers: Saving map 'MainMap' took 0.057
+[2023.04.03-23.05.34:817][320]LogFileHelpers: InternalPromptForCheckoutAndSave took 127 ms (total: 392 ms)
+[2023.04.03-23.05.34:848][320]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2023.04.03-23.05.34:867][320]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2023.04.03-23.05.34:885][320]LogUObjectHash: Compacting FUObjectHashTables data took   0.41ms
+[2023.04.03-23.05.34:889][320]AssetCheck: New page: Asset Save: MainMap
+[2023.04.03-23.05.34:889][320]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.03-23.05.37:169][442]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.03-23.05.37:227][442]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.03-23.05.37:238][442]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.03-23.05.37:286][442]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2023.04.03-23.05.37:300][442]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.03-23.05.37:300][442]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap44EE88C545913B74452EBDBDAAA9C15D.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.03-23.05.37:310][442]LogFileHelpers: Saving map 'MainMap' took 0.084
+[2023.04.03-23.05.37:318][442]LogFileHelpers: InternalPromptForCheckoutAndSave took 148 ms (total: 540 ms)
+[2023.04.03-23.05.37:321][442]AssetCheck: New page: Asset Save: MainMap
+[2023.04.03-23.05.37:321][442]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.03-23.05.37:637][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2023.04.03-23.05.38:766][459]LogSlate: Window 'Save Content' being destroyed
+[2023.04.03-23.05.38:779][459]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.03-23.05.38:860][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2023.04.03-23.05.38:872][459]LogSavePackage: Moving output files for package: /Game/Level/basic_structure
+[2023.04.03-23.05.38:872][459]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/basic_structureB2AFFEEF482A50E5DADA739257E0D572.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/basic_structure.umap'
+[2023.04.03-23.05.38:884][459]LogFileHelpers: Saving map 'basic_structure' took 0.038
+[2023.04.03-23.05.38:925][459]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2023.04.03-23.05.38:925][459]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/BP_FirstPersonCharacter960AA9A945BF36350FA242B5C0A3A8E6.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2023.04.03-23.05.38:935][459]LogFileHelpers: InternalPromptForCheckoutAndSave took 156 ms (total: 697 ms)
+[2023.04.03-23.05.38:935][459]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Level/MainMap.MainMap
+[2023.04.03-23.05.38:935][459]Cmd: MAP LOAD FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2023.04.03-23.05.38:935][459]LightingResults: New page: Lighting Build
+[2023.04.03-23.05.38:935][459]LoadErrors: New page: Loading map: MainMap.umap
+[2023.04.03-23.05.38:937][459]LogWorld: UWorld::CleanupWorld for basic_structure, bSessionEnded=true, bCleanupResources=true
+[2023.04.03-23.05.38:937][459]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.03-23.05.38:937][459]MapCheck: New page: Map Check
+[2023.04.03-23.05.38:937][459]LightingResults: New page: Lighting Build
+[2023.04.03-23.05.38:952][459]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2023.04.03-23.05.38:954][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2023.04.03-23.05.38:956][459]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.03-23.05.38:956][459]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.03-23.05.38:971][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2023.04.03-23.05.38:987][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2023.04.03-23.05.38:994][459]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMap'.
+[2023.04.03-23.05.38:994][459]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.03-23.05.38:994][459]LogAIModule: Creating AISystem for world MainMap
+[2023.04.03-23.05.39:022][459]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2023.04.03-23.05.39:037][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2023.04.03-23.05.39:046][459]Cmd: MAP CHECKDEP NOCLEARLOG
+[2023.04.03-23.05.39:046][459]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.101ms to complete.
+[2023.04.03-23.05.39:046][459]LogFileHelpers: Loading map 'MainMap' took 0.111
+[2023.04.03-23.05.39:059][459]AssetCheck: New page: Asset Save: multiple assets
+[2023.04.03-23.05.39:059][459]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter
+[2023.04.03-23.05.44:019][743]Cmd: DELETE
+[2023.04.03-23.05.44:019][743]Cmd: ACTOR DELETE
+[2023.04.03-23.05.44:028][743]LogEditorActor: Deleted Actor: BP_Item_nonstackable_C
+[2023.04.03-23.05.44:044][743]LogUObjectHash: Compacting FUObjectHashTables data took   0.38ms
+[2023.04.03-23.05.44:049][743]LogEditorActor: Deleted 1 Actors (0.023 secs)
+[2023.04.03-23.05.44:582][772]Cmd: DELETE
+[2023.04.03-23.05.44:582][772]Cmd: ACTOR DELETE
+[2023.04.03-23.05.44:583][772]LogEditorActor: Deleted Actor: BP_Item_nonstackable_C
+[2023.04.03-23.05.44:599][772]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2023.04.03-23.05.44:601][772]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.45:103][796]Cmd: DELETE
+[2023.04.03-23.05.45:103][796]Cmd: ACTOR DELETE
+[2023.04.03-23.05.45:105][796]LogEditorActor: Deleted Actor: DigitLockBody_BP_C
+[2023.04.03-23.05.45:120][796]LogUObjectHash: Compacting FUObjectHashTables data took   0.39ms
+[2023.04.03-23.05.45:122][796]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.45:683][828]Cmd: DELETE
+[2023.04.03-23.05.45:683][828]Cmd: ACTOR DELETE
+[2023.04.03-23.05.45:685][828]LogEditorActor: Deleted Actor: DigitLockDisk_BP_C
+[2023.04.03-23.05.45:700][828]LogUObjectHash: Compacting FUObjectHashTables data took   0.32ms
+[2023.04.03-23.05.45:702][828]LogEditorActor: Deleted 1 Actors (0.018 secs)
+[2023.04.03-23.05.46:297][862]Cmd: DELETE
+[2023.04.03-23.05.46:297][862]Cmd: ACTOR DELETE
+[2023.04.03-23.05.46:299][862]LogEditorActor: Deleted Actor: DigitLockDisk_BP_C
+[2023.04.03-23.05.46:315][862]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2023.04.03-23.05.46:316][862]LogEditorActor: Deleted 1 Actors (0.018 secs)
+[2023.04.03-23.05.46:763][886]Cmd: DELETE
+[2023.04.03-23.05.46:763][886]Cmd: ACTOR DELETE
+[2023.04.03-23.05.46:764][886]LogEditorActor: Deleted Actor: DigitLockDisk_BP_C
+[2023.04.03-23.05.46:780][886]LogUObjectHash: Compacting FUObjectHashTables data took   0.39ms
+[2023.04.03-23.05.46:782][886]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.47:243][912]Cmd: DELETE
+[2023.04.03-23.05.47:243][912]Cmd: ACTOR DELETE
+[2023.04.03-23.05.47:244][912]LogEditorActor: Deleted Actor: BP_Item_nonstackable_C
+[2023.04.03-23.05.47:261][912]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2023.04.03-23.05.47:263][912]LogEditorActor: Deleted 1 Actors (0.020 secs)
+[2023.04.03-23.05.48:374][973]Cmd: DELETE
+[2023.04.03-23.05.48:374][973]Cmd: ACTOR DELETE
+[2023.04.03-23.05.48:375][973]LogEditorActor: Deleted Actor: BP_Item_nonstackable_C
+[2023.04.03-23.05.48:390][973]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2023.04.03-23.05.48:392][973]LogEditorActor: Deleted 1 Actors (0.018 secs)
+[2023.04.03-23.05.48:734][992]Cmd: DELETE
+[2023.04.03-23.05.48:735][992]Cmd: ACTOR DELETE
+[2023.04.03-23.05.48:737][992]LogEditorActor: Deleted Actor: BP_Item_stackable_C
+[2023.04.03-23.05.48:752][992]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2023.04.03-23.05.48:753][992]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.49:299][ 23]Cmd: DELETE
+[2023.04.03-23.05.49:299][ 23]Cmd: ACTOR DELETE
+[2023.04.03-23.05.49:300][ 23]LogEditorActor: Deleted Actor: BP_Item_stackable_C
+[2023.04.03-23.05.49:316][ 23]LogUObjectHash: Compacting FUObjectHashTables data took   0.40ms
+[2023.04.03-23.05.49:318][ 23]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.50:424][ 87]Cmd: DELETE
+[2023.04.03-23.05.50:424][ 87]Cmd: ACTOR DELETE
+[2023.04.03-23.05.50:427][ 87]LogEditorActor: Deleted Actor: BP_Inspectable_Item_C
+[2023.04.03-23.05.50:443][ 87]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2023.04.03-23.05.50:445][ 87]LogEditorActor: Deleted 1 Actors (0.021 secs)
+[2023.04.03-23.05.51:093][124]Cmd: DELETE
+[2023.04.03-23.05.51:093][124]Cmd: ACTOR DELETE
+[2023.04.03-23.05.51:095][124]LogEditorActor: Deleted Actor: Container_Chest_C
+[2023.04.03-23.05.51:110][124]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2023.04.03-23.05.51:113][124]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.56:461][433]Cmd: DELETE
+[2023.04.03-23.05.56:461][433]Cmd: ACTOR DELETE
+[2023.04.03-23.05.56:462][433]LogEditorActor: Deleted Actor: PointLight
+[2023.04.03-23.05.56:478][433]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2023.04.03-23.05.56:480][433]LogEditorActor: Deleted 1 Actors (0.019 secs)
+[2023.04.03-23.05.59:235][596]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.03-23.05.59:294][596]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.03-23.05.59:311][596]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2023.04.03-23.05.59:318][596]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.03-23.05.59:318][596]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap95134E904BE409E2EB2DB9ACE8E76B0A.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.03-23.05.59:330][596]LogFileHelpers: Saving map 'MainMap' took 0.036
+[2023.04.03-23.05.59:337][596]LogFileHelpers: InternalPromptForCheckoutAndSave took 101 ms (total: 798 ms)
+[2023.04.03-23.05.59:341][596]AssetCheck: New page: Asset Save: MainMap
+[2023.04.03-23.05.59:341][596]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.03-23.06.06:944][ 31]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2023.04.03-23.06.06:953][ 31]LogContentBrowser: Creating deferred item: NewFolder
+[2023.04.03-23.06.06:979][ 33]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2023.04.03-23.06.12:557][366]LogContentBrowser: Attempting asset rename: NewFolder -> LevelImport
+[2023.04.03-23.06.12:557][366]LogContentBrowser: End creating deferred item NewFolder
+[2023.04.03-23.06.13:967][446]LogViewport: Scene viewport resized to 1073x378, mode Windowed.
+[2023.04.03-23.06.18:081][539]LogFactory: FactoryCreateFile: StaticMesh with FbxFactory (0 0 C:\Users\david\Desktop\Aqua.fbx)
+[2023.04.03-23.06.18:102][539]LogFbx: Loading FBX Scene from C:\Users\david\Desktop\Aqua.fbx
+[2023.04.03-23.06.18:112][539]LogFbx: FBX Scene Loaded Succesfully
+[2023.04.03-23.06.20:297][539]LogSlate: Window 'FBX Import Options' being destroyed
+[2023.04.03-23.06.20:418][539]LogFbx: Display: Triangulating static mesh Cube
+[2023.04.03-23.06.20:450][539]LogFbx: Display: Triangulating static mesh Cube.001
+[2023.04.03-23.06.20:469][539]LogFbx: Display: Triangulating static mesh Cube.002
+[2023.04.03-23.06.20:490][539]LogFbx: Display: Triangulating static mesh Cube.004
+[2023.04.03-23.06.20:509][539]LogFbx: Display: Triangulating static mesh Cube.005
+[2023.04.03-23.06.20:527][539]LogFbx: Display: Triangulating static mesh Cube.006
+[2023.04.03-23.06.20:547][539]LogFbx: Display: Triangulating static mesh Cube.008
+[2023.04.03-23.06.20:568][539]LogFbx: Display: Triangulating static mesh Cube.009
+[2023.04.03-23.06.20:589][539]LogFbx: Display: Triangulating static mesh Cube.011
+[2023.04.03-23.06.20:612][539]LogFbx: Display: Triangulating static mesh Cube.012
+[2023.04.03-23.06.20:638][539]LogFbx: Display: Triangulating static mesh Cube.013
+[2023.04.03-23.06.20:655][539]LogFbx: Display: Triangulating static mesh Cube.014
+[2023.04.03-23.06.20:675][539]LogFbx: Display: Triangulating static mesh Cube.015
+[2023.04.03-23.06.20:694][539]LogFbx: Display: Triangulating static mesh Cube.016
+[2023.04.03-23.06.20:712][539]LogFbx: Display: Triangulating static mesh Cube.017
+[2023.04.03-23.06.20:735][539]LogFbx: Display: Triangulating static mesh Cube.018
+[2023.04.03-23.06.20:752][539]LogFbx: Display: Triangulating static mesh Cube.019
+[2023.04.03-23.06.20:769][539]LogFbx: Display: Triangulating static mesh Cube.020
+[2023.04.03-23.06.20:791][539]LogFbx: Display: Triangulating static mesh Cube.021
+[2023.04.03-23.06.20:814][539]LogFbx: Display: Triangulating static mesh Cube.003
+[2023.04.03-23.06.20:831][539]LogFbx: Display: Triangulating static mesh Cube.007
+[2023.04.03-23.06.20:849][539]LogFbx: Display: Triangulating static mesh Cube.010
+[2023.04.03-23.06.20:867][539]LogFbx: Display: Triangulating static mesh Cube.022
+[2023.04.03-23.06.20:885][539]LogFbx: Display: Triangulating static mesh Cube.023
+[2023.04.03-23.06.20:905][539]LogFbx: Display: Triangulating static mesh Cube.024
+[2023.04.03-23.06.20:947][539]FBXImport: Warning: No smoothing group information was found in this FBX scene.  Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter plug-in before exporting the file.  Even for tools that don't support smoothing groups, the FBX Exporter will generate appropriate smoothing data at export-time so that correct vertex normals can be inferred while importing. 
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: ================================================
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Total job queries 180, among them cache hits 25 (13.89%)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Tracking 140 distinct input hashes that result in 101 distinct outputs (72.14%)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: RAM used: 1.09 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.13%
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Shaders Compiled: 23
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Jobs assigned 33, completed 23 (69.70%)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Average time worker was idle: 395.70 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Time job spent in pending queue: average 0.07 s, longest 0.64 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Job execution time: average 0.76 s, max 1.08 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Job life time (pending + execution): average 0.81 s, max 1.16
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 4.20 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Jobs were issued in 33 batches (only local compilation was used), average 1.00 jobs/batch
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Average processing rate: 5.47 jobs/sec
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Total thread time: 12.09 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Total thread preprocess time: 0.76 s
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Percentage time preprocessing: 6.27%
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Effective parallelization: 2.88 (times faster than compiling all shaders on one thread). Compare with number of workers: 10
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    6 times, average 0.62 sec, max 0.81 sec, min 0.49 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    6 times, average 0.60 sec, max 0.79 sec, min 0.45 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                                 FLumenCardVS (compiled    4 times, average 0.55 sec, max 0.67 sec, min 0.39 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                                  FHitProxyVS (compiled    1 times, average 0.45 sec, max 0.45 sec, min 0.45 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                          FLumenCardPS<false> (compiled    5 times, average 0.37 sec, max 0.43 sec, min 0.27 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 30.73% of total time (compiled    6 times, average 0.62 sec, max 0.81 sec, min 0.49 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 29.72% of total time (compiled    6 times, average 0.60 sec, max 0.79 sec, min 0.45 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                                 FLumenCardVS - 18.32% of total time (compiled    4 times, average 0.55 sec, max 0.67 sec, min 0.39 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                          FLumenCardPS<false> - 15.18% of total time (compiled    5 times, average 0.37 sec, max 0.43 sec, min 0.27 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display:                                                  FHitProxyVS - 3.72% of total time (compiled    1 times, average 0.45 sec, max 0.45 sec, min 0.45 sec)
+[2023.04.03-23.06.21:773][574]LogShaderCompilers: Display: ================================================
+[2023.04.03-23.06.25:403][778]LogViewport: Scene viewport resized to 2101x802, mode Windowed.
+[2023.04.03-23.06.32:883][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube
+[2023.04.03-23.06.32:884][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube
+[2023.04.03-23.06.32:884][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_0
+[2023.04.03-23.06.32:885][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001
+[2023.04.03-23.06.32:885][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001
+[2023.04.03-23.06.32:885][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_3
+[2023.04.03-23.06.32:885][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002
+[2023.04.03-23.06.32:885][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_4
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_5
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004
+[2023.04.03-23.06.32:886][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_6
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_7
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_8
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007
+[2023.04.03-23.06.32:887][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_9
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_10
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_11
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010
+[2023.04.03-23.06.32:888][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_13
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_15
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_17
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013
+[2023.04.03-23.06.32:889][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_19
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_20
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_22
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_30
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017
+[2023.04.03-23.06.32:890][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_32
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_34
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_46
+[2023.04.03-23.06.32:891][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_47
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_48
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022
+[2023.04.03-23.06.32:892][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_49
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_50
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024
+[2023.04.03-23.06.32:893][215]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_51
+[2023.04.03-23.06.34:525][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube
+[2023.04.03-23.06.34:525][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube
+[2023.04.03-23.06.34:526][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube.Aqua_Cube as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_52
+[2023.04.03-23.06.34:540][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001
+[2023.04.03-23.06.34:540][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001
+[2023.04.03-23.06.34:540][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_001.Aqua_Cube_001 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_53
+[2023.04.03-23.06.34:550][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002
+[2023.04.03-23.06.34:550][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002
+[2023.04.03-23.06.34:550][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_002.Aqua_Cube_002 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_54
+[2023.04.03-23.06.34:561][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003
+[2023.04.03-23.06.34:561][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003
+[2023.04.03-23.06.34:561][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_003.Aqua_Cube_003 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_55
+[2023.04.03-23.06.34:571][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004
+[2023.04.03-23.06.34:571][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004
+[2023.04.03-23.06.34:572][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_004.Aqua_Cube_004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_56
+[2023.04.03-23.06.34:582][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005
+[2023.04.03-23.06.34:582][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005
+[2023.04.03-23.06.34:583][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_005.Aqua_Cube_005 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_57
+[2023.04.03-23.06.34:594][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006
+[2023.04.03-23.06.34:594][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006
+[2023.04.03-23.06.34:594][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_006.Aqua_Cube_006 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_58
+[2023.04.03-23.06.34:604][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007
+[2023.04.03-23.06.34:604][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007
+[2023.04.03-23.06.34:605][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_007.Aqua_Cube_007 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_59
+[2023.04.03-23.06.34:615][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008
+[2023.04.03-23.06.34:615][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008
+[2023.04.03-23.06.34:615][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_008.Aqua_Cube_008 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_60
+[2023.04.03-23.06.34:627][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009
+[2023.04.03-23.06.34:627][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009
+[2023.04.03-23.06.34:627][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_009.Aqua_Cube_009 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_61
+[2023.04.03-23.06.34:637][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010
+[2023.04.03-23.06.34:637][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010
+[2023.04.03-23.06.34:638][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_010.Aqua_Cube_010 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_62
+[2023.04.03-23.06.34:649][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011
+[2023.04.03-23.06.34:649][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011
+[2023.04.03-23.06.34:650][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_011.Aqua_Cube_011 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_63
+[2023.04.03-23.06.34:661][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012
+[2023.04.03-23.06.34:661][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012
+[2023.04.03-23.06.34:661][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_012.Aqua_Cube_012 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_64
+[2023.04.03-23.06.34:671][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013
+[2023.04.03-23.06.34:671][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013
+[2023.04.03-23.06.34:672][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_013.Aqua_Cube_013 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_65
+[2023.04.03-23.06.34:683][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014
+[2023.04.03-23.06.34:683][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014
+[2023.04.03-23.06.34:683][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_014.Aqua_Cube_014 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_66
+[2023.04.03-23.06.34:694][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015
+[2023.04.03-23.06.34:694][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015
+[2023.04.03-23.06.34:694][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_015.Aqua_Cube_015 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_67
+[2023.04.03-23.06.34:704][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016
+[2023.04.03-23.06.34:704][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016
+[2023.04.03-23.06.34:704][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_016.Aqua_Cube_016 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_68
+[2023.04.03-23.06.34:715][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017
+[2023.04.03-23.06.34:715][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017
+[2023.04.03-23.06.34:716][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_017.Aqua_Cube_017 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_69
+[2023.04.03-23.06.34:726][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018
+[2023.04.03-23.06.34:726][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018
+[2023.04.03-23.06.34:726][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_018.Aqua_Cube_018 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_70
+[2023.04.03-23.06.34:737][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019
+[2023.04.03-23.06.34:737][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019
+[2023.04.03-23.06.34:737][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_019.Aqua_Cube_019 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_71
+[2023.04.03-23.06.34:747][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020
+[2023.04.03-23.06.34:747][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020
+[2023.04.03-23.06.34:747][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_020.Aqua_Cube_020 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_72
+[2023.04.03-23.06.34:758][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021
+[2023.04.03-23.06.34:758][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021
+[2023.04.03-23.06.34:758][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_021.Aqua_Cube_021 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_73
+[2023.04.03-23.06.34:769][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022
+[2023.04.03-23.06.34:769][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022
+[2023.04.03-23.06.34:769][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_022.Aqua_Cube_022 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_74
+[2023.04.03-23.06.34:778][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023
+[2023.04.03-23.06.34:779][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023
+[2023.04.03-23.06.34:779][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_023.Aqua_Cube_023 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_75
+[2023.04.03-23.06.34:790][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024
+[2023.04.03-23.06.34:790][312]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024
+[2023.04.03-23.06.34:790][312]LogActorFactory: Actor Factory spawned StaticMesh /Game/Mesh/LevelImport/Aqua_Cube_024.Aqua_Cube_024 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_76
+[2023.04.03-23.06.48:612][ 99]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.03-23.06.48:616][ 99]BlueprintLog: New page: Pre-Play auto-recompile
+[2023.04.03-23.06.48:619][ 99]LogPlayLevel: [PlayLevel] Compiling FirstPerson_AnimBP before play...
+[2023.04.03-23.06.48:620][ 99]LogPlayLevel: [PlayLevel]   Compiling BP_FirstPersonCharacter as a dependent...
+[2023.04.03-23.06.48:673][ 99]LogPlayLevel: [PlayLevel] Compiling BP_Item_stackable before play...
+[2023.04.03-23.06.48:706][ 99]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2023.04.03-23.06.48:707][ 99]LogPlayLevel: PlayLevel: Blueprint regeneration took 91 ms (3 blueprints)
+[2023.04.03-23.06.48:707][ 99]PIE: New page: PIE session: MainMap (Apr 3, 2023, 1:06:48 PM)
+[2023.04.03-23.06.48:708][ 99]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.03-23.06.48:711][ 99]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003130s)
+[2023.04.03-23.06.48:711][ 99]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.003161s)
+[2023.04.03-23.06.48:711][ 99]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.03-23.06.48:712][ 99]LogAIModule: Creating AISystem for world MainMap
+[2023.04.03-23.06.48:712][ 99]LogPlayLevel: PIE: World Init took: (0.000652s)
+[2023.04.03-23.06.48:729][ 99]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2023.04.03-23.06.48:730][ 99]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.03-23.06.48:730][ 99]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.03-23.06.48:730][ 99]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.03-23.06.48:730][ 99]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.03-23.06.48:730][ 99]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.03-23.06.48:730][ 99]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.03-23.06.48:733][ 99]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.03-23.06.48:810][ 99]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.03-23.06.48:810][ 99]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.03-23.06.48:810][ 99]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.03-23.06.48:810][ 99]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.03-23.06.48:811][ 99]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2023.04.03-23.06.48:811][ 99]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2023.04.03-23.06.48:812][ 99]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2023.04.03-23.06.48:812][ 99]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2023.04.03-23.06.48:812][ 99]LogInit: FAudioDevice initialized.
+[2023.04.03-23.06.48:812][ 99]LogAudio: Display: Audio Device (ID: 4) registered with world 'MainMap'.
+[2023.04.03-23.06.48:815][ 99]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.03-23.06.48:816][ 99]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.03-18.06.48
+[2023.04.03-23.06.48:816][ 99]LogWorld: Bringing up level for play took: 0.001220
+[2023.04.03-23.06.48:818][ 99]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2023.04.03-23.06.48:820][ 99]PIE: Server logged in
+[2023.04.03-23.06.48:820][ 99]PIE: Play in editor total start time 0.205 seconds.
+[2023.04.03-23.06.52:722][326]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.03-23.06.52:722][326]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.03-23.06.52:723][326]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.03-23.06.52:723][326]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.03-23.06.52:727][326]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.03-23.06.52:730][326]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.03-23.06.52:747][326]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.03-23.06.52:748][326]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2023.04.03-23.06.52:749][326]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2023.04.03-23.06.52:755][326]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2023.04.03-23.06.52:801][327]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2023.04.03-23.07.28:112][335]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.03-23.07.28:168][335]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.03-23.07.28:186][335]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2023.04.03-23.07.28:198][335]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.03-23.07.28:198][335]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap08380B634EEFD98E8A8A63B8C3A5DDAD.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.03-23.07.28:209][335]LogFileHelpers: Saving map 'MainMap' took 0.041
+[2023.04.03-23.07.28:224][335]LogFileHelpers: InternalPromptForCheckoutAndSave took 112 ms (total: 910 ms)
+[2023.04.03-23.07.28:230][335]AssetCheck: New page: Asset Save: MainMap
+[2023.04.03-23.07.28:230][335]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
