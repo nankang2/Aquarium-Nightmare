@@ -14,3 +14,13 @@ Nan Kang:
 2. Optimize the item inspection:
 2.1 when viewing an item, player can no longer move or rotate view, but player can rotate the item by scrolling the mouse wheel (press E to view the item and press R to return it)
 
+2023/4/6
+Nan Kang:
+1. Add inspecting item in backpack:
+1.1 Add a panel behind item description
+1.2 Be able to inspect item by right click the slot
+1.3 Be able to drop item back to backpack by pressing R
+2. Add holding item in backpack:
+2.1 Be able to grab item by left click the slot
+2.2 Be able to drop item back to backpack by pressing R
+
