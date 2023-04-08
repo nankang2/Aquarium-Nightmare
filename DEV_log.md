@@ -24,3 +24,9 @@ Nan Kang:
 2.1 Be able to grab item by left click the slot
 2.2 Be able to drop item back to backpack by pressing R
 
+2023/4/7
+Nan Kang:
+1. Fix inventory issues:
+1.1 Disable hold/inspect item when already holding/inspecting one
+2. Add new feature to player:
+2.1 Add holding flag and holding item id to player bp
