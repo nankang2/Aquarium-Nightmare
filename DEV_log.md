@@ -30,3 +30,11 @@ Nan Kang:
 1.1 Disable hold/inspect item when already holding/inspecting one
 2. Add new feature to player:
 2.1 Add holding flag and holding item id to player bp
+
+2023/4/10
+Nan Kang:
+1. Complete the basic function of the journal
+1.1 go to prev/next page
+1.2 show "lost page" if page is not found
+1.3 flip audio
+1.4 pick up pages
