@@ -3788,3 +3788,626 @@ LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
 [2023.04.11-21.43.37:924][ 26]AssetCheck: New page: Asset Save: multiple assets
 [2023.04.11-21.43.37:924][ 26]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/Puzzles/DigitLock/DigitLockBody_BP.DigitLockBody_BP
 [2023.04.11-21.43.37:924][ 26]LogContentValidation: Display: Validating /Script/Engine.MaterialInstanceConstant /Game/AquariumPro/Materials/MI_Water_Clean_Inst_2.MI_Water_Clean_Inst_2
+[2023.04.11-21.44.08:513][869]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-21.44.08:519][869]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-21.44.08:519][869]PIE: New page: PIE session: MainMap (Apr 11, 2023, 11:44:08 AM)
+[2023.04.11-21.44.08:520][869]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.44.08:535][869]LogPlayLevel: PIE: StaticDuplicateObject took: (0.015385s)
+[2023.04.11-21.44.08:535][869]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.015422s)
+[2023.04.11-21.44.08:535][869]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-21.44.08:535][869]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-21.44.08:536][869]LogPlayLevel: PIE: World Init took: (0.000847s)
+[2023.04.11-21.44.08:576][869]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2023.04.11-21.44.08:577][869]LogAudio: Display: Creating Audio Device:                 Id: 19, Scope: Unique, Realtime: True
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-21.44.08:577][869]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-21.44.08:577][869]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-21.44.08:577][869]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-21.44.08:577][869]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-21.44.08:577][869]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-21.44.08:581][869]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-21.44.08:660][869]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-21.44.08:660][869]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-21.44.08:660][869]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-21.44.08:660][869]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-21.44.08:661][869]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=19
+[2023.04.11-21.44.08:661][869]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=19
+[2023.04.11-21.44.08:662][869]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=19
+[2023.04.11-21.44.08:662][869]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=19
+[2023.04.11-21.44.08:662][869]LogInit: FAudioDevice initialized.
+[2023.04.11-21.44.08:662][869]LogAudio: Display: Audio Device (ID: 19) registered with world 'MainMap'.
+[2023.04.11-21.44.08:665][869]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-21.44.08:675][869]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-16.44.08
+[2023.04.11-21.44.08:675][869]LogWorld: Bringing up level for play took: 0.010112
+[2023.04.11-21.44.08:677][869]LogOnline: OSS: Created online subsystem instance for: :Context_72
+[2023.04.11-21.44.08:679][869]PIE: Server logged in
+[2023.04.11-21.44.08:680][869]PIE: Play in editor total start time 0.161 seconds.
+[2023.04.11-21.44.21:014][587]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.44.21:014][587]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.44.21:014][587]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-21.44.21:015][587]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.44.21:021][587]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-21.44.21:026][587]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.44.21:065][587]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.44.21:065][587]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=19
+[2023.04.11-21.44.21:067][587]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=19
+[2023.04.11-21.44.21:079][587]LogUObjectHash: Compacting FUObjectHashTables data took   1.14ms
+[2023.04.11-21.44.21:127][588]LogPlayLevel: Display: Destroying online subsystem :Context_72
+[2023.04.11-21.44.30:856][123]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-21.44.30:863][123]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-21.44.30:863][123]PIE: New page: PIE session: MainMap (Apr 11, 2023, 11:44:30 AM)
+[2023.04.11-21.44.30:863][123]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.44.30:878][123]LogPlayLevel: PIE: StaticDuplicateObject took: (0.015105s)
+[2023.04.11-21.44.30:879][123]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.015139s)
+[2023.04.11-21.44.30:879][123]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-21.44.30:879][123]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-21.44.30:879][123]LogPlayLevel: PIE: World Init took: (0.000702s)
+[2023.04.11-21.44.30:920][123]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2023.04.11-21.44.30:922][123]LogAudio: Display: Creating Audio Device:                 Id: 20, Scope: Unique, Realtime: True
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-21.44.30:923][123]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-21.44.30:923][123]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-21.44.30:923][123]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-21.44.30:923][123]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-21.44.30:923][123]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-21.44.30:925][123]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-21.44.31:004][123]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-21.44.31:004][123]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-21.44.31:004][123]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-21.44.31:004][123]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-21.44.31:005][123]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=20
+[2023.04.11-21.44.31:005][123]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=20
+[2023.04.11-21.44.31:008][123]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=20
+[2023.04.11-21.44.31:008][123]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=20
+[2023.04.11-21.44.31:008][123]LogInit: FAudioDevice initialized.
+[2023.04.11-21.44.31:008][123]LogAudio: Display: Audio Device (ID: 20) registered with world 'MainMap'.
+[2023.04.11-21.44.31:012][123]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-21.44.31:022][123]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-16.44.31
+[2023.04.11-21.44.31:022][123]LogWorld: Bringing up level for play took: 0.011309
+[2023.04.11-21.44.31:024][123]LogOnline: OSS: Created online subsystem instance for: :Context_73
+[2023.04.11-21.44.31:026][123]PIE: Server logged in
+[2023.04.11-21.44.31:027][123]PIE: Play in editor total start time 0.164 seconds.
+[2023.04.11-21.44.38:583][553]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.44.38:583][553]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.44.38:584][553]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-21.44.38:585][553]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.44.38:592][553]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-21.44.38:597][553]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.44.38:638][553]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.44.38:639][553]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=20
+[2023.04.11-21.44.38:640][553]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=20
+[2023.04.11-21.44.38:651][553]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2023.04.11-21.44.38:699][554]LogPlayLevel: Display: Destroying online subsystem :Context_73
+[2023.04.11-21.52.48:093][799]LogShaderCompilers: Display: ================================================
+[2023.04.11-21.52.48:093][799]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2023.04.11-21.52.48:093][799]LogShaderCompilers: Display: Total job queries 1703, among them cache hits 455 (26.72%)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Tracking 1248 distinct input hashes that result in 566 distinct outputs (45.35%)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: RAM used: 8.33 MB (0.01 GB) of 819.20 MB (0.80 GB) budget. Usage: 1.02%
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Shaders Compiled: 738
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Jobs assigned 738, completed 738 (100.00%)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Average time worker was idle: 34.99 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Time job spent in pending queue: average 3.36 s, longest 19.15 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Job execution time: average 1.02 s, max 4.39 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Job life time (pending + execution): average 4.38 s, max 19.97
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 111.73 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Jobs were issued in 738 batches (only local compilation was used), average 1.00 jobs/batch
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Average processing rate: 6.60 jobs/sec
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Total thread time: 587.65 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Total thread preprocess time: 37.46 s
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Percentage time preprocessing: 6.37%
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Effective parallelization: 5.26 (times faster than compiling all shaders on one thread). Compare with number of workers: 10
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                         TBasePassPSFNoLightMapPolicySkylight (compiled    9 times, average 1.38 sec, max 3.76 sec, min 0.81 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:        TBasePassPSFCachedPointIndirectLightingPolicySkylight (compiled    5 times, average 1.14 sec, max 1.25 sec, min 0.87 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                TBasePassPSFCachedPointIndirectLightingPolicy (compiled    5 times, average 1.12 sec, max 1.24 sec, min 0.89 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: TBasePassPSFPrecomputedVolumetricLightmapLightingPolicySkylight (compiled    5 times, average 1.10 sec, max 1.25 sec, min 0.84 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:          TBasePassPSTDistanceFieldShadowsAndLightMapPolicyHQ (compiled    2 times, average 1.03 sec, max 1.21 sec, min 0.84 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 20.08% of total time (compiled  123 times, average 0.96 sec, max 1.53 sec, min 0.46 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 18.87% of total time (compiled  124 times, average 0.89 sec, max 1.46 sec, min 0.41 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                                                 FLumenCardVS - 11.07% of total time (compiled   84 times, average 0.77 sec, max 1.16 sec, min 0.45 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:                                          FLumenCardPS<false> - 7.44% of total time (compiled   84 times, average 0.52 sec, max 0.89 sec, min 0.28 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display:      TBasePassPSFPrecomputedVolumetricLightmapLightingPolicy - 6.27% of total time (compiled   37 times, average 1.00 sec, max 1.38 sec, min 0.74 sec)
+[2023.04.11-21.52.48:094][799]LogShaderCompilers: Display: ================================================
+[2023.04.11-21.53.02:753][669]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-21.53.02:761][669]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-21.53.02:761][669]PIE: New page: PIE session: MainMap (Apr 11, 2023, 11:53:02 AM)
+[2023.04.11-21.53.02:761][669]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.53.02:778][669]LogPlayLevel: PIE: StaticDuplicateObject took: (0.017337s)
+[2023.04.11-21.53.02:778][669]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.017375s)
+[2023.04.11-21.53.02:778][669]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-21.53.02:779][669]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-21.53.02:779][669]LogPlayLevel: PIE: World Init took: (0.001155s)
+[2023.04.11-21.53.02:829][669]LogUObjectHash: Compacting FUObjectHashTables data took   1.59ms
+[2023.04.11-21.53.02:831][669]LogAudio: Display: Creating Audio Device:                 Id: 21, Scope: Unique, Realtime: True
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-21.53.02:831][669]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-21.53.02:831][669]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-21.53.02:831][669]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-21.53.02:831][669]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-21.53.02:831][669]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-21.53.02:834][669]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-21.53.02:920][669]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-21.53.02:920][669]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-21.53.02:920][669]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-21.53.02:920][669]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-21.53.02:924][669]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=21
+[2023.04.11-21.53.02:924][669]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=21
+[2023.04.11-21.53.02:925][669]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=21
+[2023.04.11-21.53.02:925][669]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=21
+[2023.04.11-21.53.02:925][669]LogInit: FAudioDevice initialized.
+[2023.04.11-21.53.02:925][669]LogAudio: Display: Audio Device (ID: 21) registered with world 'MainMap'.
+[2023.04.11-21.53.02:929][669]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-21.53.02:940][669]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-16.53.02
+[2023.04.11-21.53.02:940][669]LogWorld: Bringing up level for play took: 0.011299
+[2023.04.11-21.53.02:943][669]LogOnline: OSS: Created online subsystem instance for: :Context_74
+[2023.04.11-21.53.02:946][669]PIE: Server logged in
+[2023.04.11-21.53.02:947][669]PIE: Play in editor total start time 0.186 seconds.
+[2023.04.11-21.54.15:933][ 38]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.54.15:933][ 38]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-21.54.15:934][ 38]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-21.54.15:935][ 38]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.54.15:940][ 38]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-21.54.15:945][ 38]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-21.54.15:989][ 38]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-21.54.15:990][ 38]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=21
+[2023.04.11-21.54.15:992][ 38]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=21
+[2023.04.11-21.54.16:003][ 38]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2023.04.11-21.54.16:050][ 39]LogPlayLevel: Display: Destroying online subsystem :Context_74
+[2023.04.11-21.55.40:640][991]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004
+[2023.04.11-21.55.40:640][991]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004
+[2023.04.11-21.55.40:641][991]LogActorFactory: Actor Factory spawned StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_208
+[2023.04.11-21.55.41:719][ 54]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004
+[2023.04.11-21.55.41:719][ 54]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004
+[2023.04.11-21.55.41:722][ 54]LogActorFactory: Actor Factory spawned StaticMesh /Game/BankBuilding/Meshes/SM_Bin_004.SM_Bin_004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_209
+[2023.04.11-21.55.50:915][581]LogUObjectHash: Compacting FUObjectHashTables data took   2.30ms
+[2023.04.11-21.55.50:918][581]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-21.55.50:994][581]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-21.55.51:037][581]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2023.04.11-21.55.51:088][581]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-21.55.51:088][581]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap2A236A314470CD389BBDF8992B4FE7FA.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-21.55.51:105][581]LogFileHelpers: Saving map 'MainMap' took 0.112
+[2023.04.11-21.55.51:115][581]LogFileHelpers: InternalPromptForCheckoutAndSave took 196 ms (total: 16.5 sec)
+[2023.04.11-21.55.51:122][581]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-21.55.51:122][581]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-21.56.54:261][167]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2023.04.11-21.57.06:311][883]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Puzzles/DigitLock/DigitLockDisk_BP.DigitLockDisk_BP
+[2023.04.11-21.57.06:311][883]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-21.57.33:165][432]BlueprintLog: New page: Compile DigitLockDisk_BP
+[2023.04.11-21.57.33:250][432]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2023.04.11-21.57.43:768][ 56]LogUObjectHash: Compacting FUObjectHashTables data took   1.62ms
+[2023.04.11-21.57.43:771][ 56]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-21.57.43:849][ 56]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-21.57.43:896][ 56]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2023.04.11-21.57.43:940][ 56]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-21.57.43:940][ 56]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap12055EE1413DC3539BA0238B04F20AFC.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-21.57.43:957][ 56]LogFileHelpers: Saving map 'MainMap' took 0.108
+[2023.04.11-21.57.44:011][ 56]LogSavePackage: Moving output files for package: /Game/Puzzles/DigitLock/DigitLockDisk_BP
+[2023.04.11-21.57.44:012][ 56]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/DigitLockDisk_BP8CEEDB2744AF9AFB3EAAF1BA55E7F538.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Puzzles/DigitLock/DigitLockDisk_BP.uasset'
+[2023.04.11-21.57.44:023][ 56]LogFileHelpers: InternalPromptForCheckoutAndSave took 252 ms (total: 16.8 sec)
+[2023.04.11-21.57.44:031][ 56]AssetCheck: New page: Asset Save: multiple assets
+[2023.04.11-21.57.44:031][ 56]LogContentValidation: Display: Validating /Script/Engine.Blueprint /Game/Puzzles/DigitLock/DigitLockDisk_BP.DigitLockDisk_BP
+[2023.04.11-21.57.44:031][ 56]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-21.57.57:601][863]BlueprintLog: New page: Compile DigitLockDisk_BP
+[2023.04.11-21.57.57:673][863]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2023.04.11-21.58.38:246][202]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2023.04.11-21.58.38:250][202]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-21.58.38:326][202]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-21.58.38:374][202]LogUObjectHash: Compacting FUObjectHashTables data took   0.67ms
+[2023.04.11-21.58.38:420][202]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-21.58.38:420][202]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap667AA46945A51780121F098361912467.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-21.58.38:433][202]LogFileHelpers: Saving map 'MainMap' took 0.106
+[2023.04.11-21.58.38:443][202]LogFileHelpers: InternalPromptForCheckoutAndSave took 193 ms (total: 16.9 sec)
+[2023.04.11-21.58.38:450][202]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-21.58.38:450][202]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.01.05:620][231]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-22.01.05:627][231]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-22.01.05:627][231]PIE: New page: PIE session: MainMap (Apr 11, 2023, 12:01:05 PM)
+[2023.04.11-22.01.05:653][231]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.01.05:670][231]LogPlayLevel: PIE: StaticDuplicateObject took: (0.016624s)
+[2023.04.11-22.01.05:670][231]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.016673s)
+[2023.04.11-22.01.05:670][231]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-22.01.05:670][231]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-22.01.05:671][231]LogPlayLevel: PIE: World Init took: (0.000890s)
+[2023.04.11-22.01.05:725][231]LogUObjectHash: Compacting FUObjectHashTables data took   1.37ms
+[2023.04.11-22.01.05:726][231]LogAudio: Display: Creating Audio Device:                 Id: 22, Scope: Unique, Realtime: True
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-22.01.05:726][231]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-22.01.05:726][231]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-22.01.05:726][231]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-22.01.05:726][231]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-22.01.05:726][231]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-22.01.05:729][231]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-22.01.05:810][231]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-22.01.05:810][231]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-22.01.05:810][231]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-22.01.05:810][231]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-22.01.05:812][231]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=22
+[2023.04.11-22.01.05:812][231]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=22
+[2023.04.11-22.01.05:814][231]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=22
+[2023.04.11-22.01.05:814][231]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=22
+[2023.04.11-22.01.05:814][231]LogInit: FAudioDevice initialized.
+[2023.04.11-22.01.05:814][231]LogAudio: Display: Audio Device (ID: 22) registered with world 'MainMap'.
+[2023.04.11-22.01.05:817][231]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-22.01.05:828][231]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-17.01.05
+[2023.04.11-22.01.05:828][231]LogWorld: Bringing up level for play took: 0.011010
+[2023.04.11-22.01.05:830][231]LogOnline: OSS: Created online subsystem instance for: :Context_76
+[2023.04.11-22.01.05:833][231]PIE: Server logged in
+[2023.04.11-22.01.05:833][231]PIE: Play in editor total start time 0.206 seconds.
+[2023.04.11-22.01.18:172][946]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.01.18:172][946]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.01.18:174][946]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-22.01.18:174][946]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.01.18:180][946]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-22.01.18:186][946]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.01.18:231][946]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.01.18:232][946]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=22
+[2023.04.11-22.01.18:234][946]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=22
+[2023.04.11-22.01.18:245][946]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2023.04.11-22.01.18:290][947]LogPlayLevel: Display: Destroying online subsystem :Context_76
+[2023.04.11-22.02.03:528][557]Cmd: DELETE
+[2023.04.11-22.02.03:528][557]Cmd: ACTOR DELETE
+[2023.04.11-22.02.03:535][557]LogEditorActor: Deleted Actor: StaticMeshActor
+[2023.04.11-22.02.03:584][557]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2023.04.11-22.02.03:585][557]LogEditorActor: Deleted 1 Actors (0.057 secs)
+[2023.04.11-22.02.09:649][900]Cmd: EDIT COPY
+[2023.04.11-22.02.09:849][912]Cmd: EDIT PASTE
+[2023.04.11-22.02.15:987][252]Cmd: EDIT COPY
+[2023.04.11-22.02.16:184][263]Cmd: EDIT PASTE
+[2023.04.11-22.02.21:195][537]LogUObjectHash: Compacting FUObjectHashTables data took   1.80ms
+[2023.04.11-22.02.21:198][537]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.02.21:274][537]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.02.21:324][537]LogUObjectHash: Compacting FUObjectHashTables data took   0.60ms
+[2023.04.11-22.02.21:378][537]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.02.21:378][537]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap38B7E5BB4D7400A8337BB69CED9F1F34.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.02.21:394][537]LogFileHelpers: Saving map 'MainMap' took 0.121
+[2023.04.11-22.02.21:403][537]LogFileHelpers: InternalPromptForCheckoutAndSave took 205 ms (total: 17.2 sec)
+[2023.04.11-22.02.21:411][537]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.02.21:411][537]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.02.57:865][610]LogTexture: Display: Building textures: /Game/AquariumPro/Textures/T_FrameClamp.T_FrameClamp (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 146.645823 MB), EncodeSpeed: Fast
+[2023.04.11-22.02.57:874][610]LogTexture: Display: Building textures: /Game/AquariumPro/Textures/T_Noises.T_Noises (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 146.645823 MB), EncodeSpeed: Fast
+[2023.04.11-22.02.57:923][610]LogTexture: Display: Building textures: /Game/AquariumPro/Textures/T_WaterSplash2.T_WaterSplash2 (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 288.062484 MB), EncodeSpeed: Fast
+[2023.04.11-22.02.58:016][610]LogTexture: Display: Building textures: /Game/AquariumPro/Textures/T_WaterSplash2_N.T_WaterSplash2_N (TFO_BC5, 2048x2048 x1x1x1) (Required Memory Estimate: 426.562488 MB), EncodeSpeed: Fast
+[2023.04.11-22.02.58:195][610]LogTexture: Display: Building textures: /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes:ThumbnailTexture (TFO_DXT1, 512x512 x1x1x1) (Required Memory Estimate: 29.89575 MB), EncodeSpeed: Fast
+[2023.04.11-22.02.58:254][610]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes
+[2023.04.11-22.02.58:254][610]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes
+[2023.04.11-22.02.58:255][610]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_0
+[2023.04.11-22.02.58:257][610]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_0
+[2023.04.11-22.02.58:815][638]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes
+[2023.04.11-22.02.58:815][638]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes
+[2023.04.11-22.02.58:820][638]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_1
+[2023.04.11-22.02.58:822][638]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Water_Splashes.P_Water_Splashes as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_1
+[2023.04.11-22.02.59:038][644]LogShaderCompilers: Display: ================================================
+[2023.04.11-22.02.59:038][644]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Total job queries 1711, among them cache hits 457 (26.71%)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Tracking 1252 distinct input hashes that result in 570 distinct outputs (45.53%)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: RAM used: 8.36 MB (0.01 GB) of 819.20 MB (0.80 GB) budget. Usage: 1.02%
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Shaders Compiled: 740
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Jobs assigned 742, completed 740 (99.73%)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Average time worker was idle: 48.07 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Time job spent in pending queue: average 3.35 s, longest 19.15 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Job execution time: average 1.01 s, max 4.39 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Job life time (pending + execution): average 4.37 s, max 19.97
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 112.49 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Jobs were issued in 742 batches (only local compilation was used), average 1.00 jobs/batch
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Average processing rate: 6.58 jobs/sec
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Total thread time: 588.55 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Total thread preprocess time: 37.54 s
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Percentage time preprocessing: 6.38%
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Effective parallelization: 5.23 (times faster than compiling all shaders on one thread). Compare with number of workers: 10
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                         TBasePassPSFNoLightMapPolicySkylight (compiled    9 times, average 1.38 sec, max 3.76 sec, min 0.81 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:        TBasePassPSFCachedPointIndirectLightingPolicySkylight (compiled    5 times, average 1.14 sec, max 1.25 sec, min 0.87 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                TBasePassPSFCachedPointIndirectLightingPolicy (compiled    5 times, average 1.12 sec, max 1.24 sec, min 0.89 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: TBasePassPSFPrecomputedVolumetricLightmapLightingPolicySkylight (compiled    5 times, average 1.10 sec, max 1.25 sec, min 0.84 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:          TBasePassPSTDistanceFieldShadowsAndLightMapPolicyHQ (compiled    2 times, average 1.03 sec, max 1.21 sec, min 0.84 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 20.05% of total time (compiled  123 times, average 0.96 sec, max 1.53 sec, min 0.46 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 18.84% of total time (compiled  124 times, average 0.89 sec, max 1.46 sec, min 0.41 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                                                 FLumenCardVS - 11.05% of total time (compiled   84 times, average 0.77 sec, max 1.16 sec, min 0.45 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:                                          FLumenCardPS<false> - 7.43% of total time (compiled   84 times, average 0.52 sec, max 0.89 sec, min 0.28 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display:      TBasePassPSFPrecomputedVolumetricLightmapLightingPolicy - 6.26% of total time (compiled   37 times, average 1.00 sec, max 1.38 sec, min 0.74 sec)
+[2023.04.11-22.02.59:039][644]LogShaderCompilers: Display: ================================================
+[2023.04.11-22.03.13:467][485]Cmd: DELETE
+[2023.04.11-22.03.13:467][485]Cmd: ACTOR DELETE
+[2023.04.11-22.03.13:471][485]LogEditorActor: Deleted Actor: Emitter
+[2023.04.11-22.03.13:518][485]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2023.04.11-22.03.13:520][485]LogEditorActor: Deleted 1 Actors (0.053 secs)
+[2023.04.11-22.03.14:823][560]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam
+[2023.04.11-22.03.14:824][560]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam
+[2023.04.11-22.03.14:824][560]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_2
+[2023.04.11-22.03.14:825][560]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_2
+[2023.04.11-22.03.15:438][596]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam
+[2023.04.11-22.03.15:438][596]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam
+[2023.04.11-22.03.15:441][596]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_3
+[2023.04.11-22.03.15:442][596]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_Foam.P_Waterfall_Foam as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_3
+[2023.04.11-22.03.25:937][207]Cmd: DELETE
+[2023.04.11-22.03.25:937][207]Cmd: ACTOR DELETE
+[2023.04.11-22.03.25:943][207]LogEditorActor: Deleted Actor: Emitter
+[2023.04.11-22.03.25:996][207]LogUObjectHash: Compacting FUObjectHashTables data took   1.37ms
+[2023.04.11-22.03.25:999][207]LogEditorActor: Deleted 1 Actors (0.062 secs)
+[2023.04.11-22.03.27:311][280]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud
+[2023.04.11-22.03.27:311][280]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud
+[2023.04.11-22.03.27:312][280]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_4
+[2023.04.11-22.03.27:313][280]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_4
+[2023.04.11-22.03.27:740][305]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud
+[2023.04.11-22.03.27:740][305]LogActorFactory: Actor Factory attempting to spawn ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud
+[2023.04.11-22.03.27:743][305]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_5
+[2023.04.11-22.03.27:744][305]LogActorFactory: Actor Factory spawned ParticleSystem /Game/AquariumPro/FX/P_Waterfall_mud.P_Waterfall_mud as actor: Emitter /Game/Level/MainMap.MainMap:PersistentLevel.Emitter_5
+[2023.04.11-22.03.56:848][940]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.03.56:920][940]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.03.56:967][940]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2023.04.11-22.03.57:016][940]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.03.57:016][940]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap6F9D7D9B4A0FF0AB8780B2B463038783.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.03.57:030][940]LogFileHelpers: Saving map 'MainMap' took 0.110
+[2023.04.11-22.03.57:040][940]LogFileHelpers: InternalPromptForCheckoutAndSave took 191 ms (total: 17.3 sec)
+[2023.04.11-22.03.57:048][940]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.03.57:048][940]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.04.34:824][112]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank
+[2023.04.11-22.04.34:824][112]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank
+[2023.04.11-22.04.34:825][112]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_213
+[2023.04.11-22.04.35:324][141]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank
+[2023.04.11-22.04.35:324][141]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank
+[2023.04.11-22.04.35:327][141]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Props/SM_Tank.SM_Tank as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_214
+[2023.04.11-22.04.45:647][745]Cmd: DELETE
+[2023.04.11-22.04.45:647][745]Cmd: ACTOR DELETE
+[2023.04.11-22.04.45:653][745]LogEditorActor: Deleted Actor: StaticMeshActor
+[2023.04.11-22.04.45:701][745]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2023.04.11-22.04.45:703][745]LogEditorActor: Deleted 1 Actors (0.056 secs)
+[2023.04.11-22.04.47:295][829]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room
+[2023.04.11-22.04.47:295][829]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room
+[2023.04.11-22.04.47:295][829]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_215
+[2023.04.11-22.04.47:956][868]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room
+[2023.04.11-22.04.47:956][868]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room
+[2023.04.11-22.04.47:959][868]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Props/SM_Tank-Arc-Room.SM_Tank-Arc-Room as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_216
+[2023.04.11-22.05.55:974][695]Cmd: EDIT COPY
+[2023.04.11-22.05.56:169][706]Cmd: EDIT PASTE
+[2023.04.11-22.06.03:317][119]Cmd: EDIT COPY
+[2023.04.11-22.06.03:484][129]Cmd: EDIT PASTE
+[2023.04.11-22.06.14:745][778]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-22.06.14:751][778]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-22.06.14:751][778]PIE: New page: PIE session: MainMap (Apr 11, 2023, 12:06:14 PM)
+[2023.04.11-22.06.14:772][778]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.06.14:789][778]LogPlayLevel: PIE: StaticDuplicateObject took: (0.016810s)
+[2023.04.11-22.06.14:789][778]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.016855s)
+[2023.04.11-22.06.14:789][778]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-22.06.14:789][778]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-22.06.14:790][778]LogPlayLevel: PIE: World Init took: (0.001013s)
+[2023.04.11-22.06.14:840][778]LogUObjectHash: Compacting FUObjectHashTables data took   1.11ms
+[2023.04.11-22.06.14:841][778]LogAudio: Display: Creating Audio Device:                 Id: 23, Scope: Unique, Realtime: True
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-22.06.14:841][778]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-22.06.14:841][778]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-22.06.14:842][778]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-22.06.14:842][778]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-22.06.14:842][778]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-22.06.14:844][778]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-22.06.14:928][778]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-22.06.14:929][778]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-22.06.14:929][778]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-22.06.14:929][778]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-22.06.14:930][778]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=23
+[2023.04.11-22.06.14:930][778]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=23
+[2023.04.11-22.06.14:932][778]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=23
+[2023.04.11-22.06.14:932][778]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=23
+[2023.04.11-22.06.14:932][778]LogInit: FAudioDevice initialized.
+[2023.04.11-22.06.14:932][778]LogAudio: Display: Audio Device (ID: 23) registered with world 'MainMap'.
+[2023.04.11-22.06.14:935][778]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-22.06.14:945][778]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-17.06.14
+[2023.04.11-22.06.14:946][778]LogWorld: Bringing up level for play took: 0.011446
+[2023.04.11-22.06.14:948][778]LogOnline: OSS: Created online subsystem instance for: :Context_77
+[2023.04.11-22.06.14:950][778]PIE: Server logged in
+[2023.04.11-22.06.14:952][778]PIE: Play in editor total start time 0.2 seconds.
+[2023.04.11-22.06.18:983][ 10]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.06.18:983][ 10]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.06.18:984][ 10]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-22.06.18:985][ 10]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.06.18:990][ 10]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-22.06.18:996][ 10]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.06.19:042][ 10]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.06.19:044][ 10]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=23
+[2023.04.11-22.06.19:046][ 10]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=23
+[2023.04.11-22.06.19:056][ 10]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2023.04.11-22.06.19:105][ 11]LogPlayLevel: Display: Destroying online subsystem :Context_77
+[2023.04.11-22.06.46:852][595]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2023.04.11-22.06.46:855][595]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.06.46:935][595]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.06.46:982][595]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2023.04.11-22.06.47:031][595]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.06.47:031][595]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap0CBAD47B4FBEB1DB060DC886FA44F633.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.06.47:044][595]LogFileHelpers: Saving map 'MainMap' took 0.110
+[2023.04.11-22.06.47:056][595]LogFileHelpers: InternalPromptForCheckoutAndSave took 199 ms (total: 17.5 sec)
+[2023.04.11-22.06.47:064][595]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.06.47:064][595]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.06.57:463][180]Cmd: DELETE
+[2023.04.11-22.06.57:463][180]Cmd: ACTOR DELETE
+[2023.04.11-22.06.57:470][180]LogEditorActor: Deleted Actor: StaticMeshActor
+[2023.04.11-22.06.57:518][180]LogUObjectHash: Compacting FUObjectHashTables data took   1.51ms
+[2023.04.11-22.06.57:520][180]LogEditorActor: Deleted 1 Actors (0.057 secs)
+[2023.04.11-22.07.07:790][791]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2023.04.11-22.07.07:797][791]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2023.04.11-22.07.07:797][791]PIE: New page: PIE session: MainMap (Apr 11, 2023, 12:07:07 PM)
+[2023.04.11-22.07.07:797][791]LogPlayLevel: Creating play world package: /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.07.07:814][791]LogPlayLevel: PIE: StaticDuplicateObject took: (0.016746s)
+[2023.04.11-22.07.07:814][791]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Level/MainMap.MainMap to /Game/Level/UEDPIE_0_MainMap.MainMap (0.016781s)
+[2023.04.11-22.07.07:814][791]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-22.07.07:815][791]LogAIModule: Creating AISystem for world MainMap
+[2023.04.11-22.07.07:815][791]LogPlayLevel: PIE: World Init took: (0.000936s)
+[2023.04.11-22.07.07:860][791]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2023.04.11-22.07.07:863][791]LogAudio: Display: Creating Audio Device:                 Id: 24, Scope: Unique, Realtime: True
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2023.04.11-22.07.07:863][791]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2023.04.11-22.07.07:863][791]LogAudio: Display: AudioDevice MaxSources: 32
+[2023.04.11-22.07.07:863][791]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2023.04.11-22.07.07:863][791]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2023.04.11-22.07.07:863][791]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2023.04.11-22.07.07:865][791]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2023.04.11-22.07.07:951][791]LogAudioMixer: Display: Using Audio Hardware Device 扬声器 (Realtek(R) Audio)
+[2023.04.11-22.07.07:952][791]LogAudioMixer: Display: Initializing Sound Submixes...
+[2023.04.11-22.07.07:952][791]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2023.04.11-22.07.07:952][791]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2023.04.11-22.07.07:955][791]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=24
+[2023.04.11-22.07.07:955][791]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=24
+[2023.04.11-22.07.07:957][791]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=24
+[2023.04.11-22.07.07:957][791]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=24
+[2023.04.11-22.07.07:957][791]LogInit: FAudioDevice initialized.
+[2023.04.11-22.07.07:957][791]LogAudio: Display: Audio Device (ID: 24) registered with world 'MainMap'.
+[2023.04.11-22.07.07:960][791]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2023.04.11-22.07.07:972][791]LogWorld: Bringing World /Game/Level/UEDPIE_0_MainMap.MainMap up for play (max tick rate 60) at 2023.04.11-17.07.07
+[2023.04.11-22.07.07:973][791]LogWorld: Bringing up level for play took: 0.012986
+[2023.04.11-22.07.07:975][791]LogOnline: OSS: Created online subsystem instance for: :Context_78
+[2023.04.11-22.07.07:977][791]PIE: Server logged in
+[2023.04.11-22.07.07:978][791]PIE: Play in editor total start time 0.181 seconds.
+[2023.04.11-22.07.24:473][754]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.07.24:473][754]LogWorld: BeginTearingDown for /Game/Level/UEDPIE_0_MainMap
+[2023.04.11-22.07.24:473][754]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-22.07.24:474][754]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.07.24:480][754]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2023.04.11-22.07.24:486][754]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.07.24:531][754]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2023.04.11-22.07.24:534][754]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=24
+[2023.04.11-22.07.24:535][754]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=24
+[2023.04.11-22.07.24:547][754]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2023.04.11-22.07.24:601][755]LogPlayLevel: Display: Destroying online subsystem :Context_78
+[2023.04.11-22.07.41:874][677]LogStaticMesh: Display: Building static mesh SM_Tank-Arc...
+[2023.04.11-22.07.41:899][677]LogStaticMesh: Built static mesh [0.03s] /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.07.42:020][678]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.07.42:020][678]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.07.42:020][678]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_219
+[2023.04.11-22.07.42:830][724]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.07.42:830][724]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.07.42:833][724]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_220
+[2023.04.11-22.08.20:081][880]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/AquariumPro/Meshes/TankParts/SM_Tank-Arc.SM_Tank-Arc
+[2023.04.11-22.08.20:088][880]LogChaos: FPhysicsSolverBase::AsyncDt:-1.000000
+[2023.04.11-22.08.20:400][880]LogViewport: Scene viewport resized to 1877x1302, mode Windowed.
+[2023.04.11-22.08.31:034][507]LogWorld: UWorld::CleanupWorld for World_55, bSessionEnded=true, bCleanupResources=true
+[2023.04.11-22.08.31:035][507]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2023.04.11-22.09.19:504][221]Cmd: TRANSACTION UNDO
+[2023.04.11-22.09.19:504][221]LogEditorTransaction: Undo Move Elements
+[2023.04.11-22.09.25:529][559]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.09.25:631][559]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.09.25:686][559]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2023.04.11-22.09.25:740][559]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.09.25:740][559]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap11A2DA2C41978D48A2ACA09F004CF3DB.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.09.25:755][559]LogFileHelpers: Saving map 'MainMap' took 0.123
+[2023.04.11-22.09.25:764][559]LogFileHelpers: InternalPromptForCheckoutAndSave took 235 ms (total: 17.8 sec)
+[2023.04.11-22.09.25:772][559]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.09.25:772][559]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.09.43:742][590]LogStaticMesh: Display: Building static mesh SM_WallTank001_Tank...
+[2023.04.11-22.09.43:845][593]LogStaticMesh: Built static mesh [0.10s] /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank
+[2023.04.11-22.09.43:910][594]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank
+[2023.04.11-22.09.43:910][594]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank
+[2023.04.11-22.09.43:911][594]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_221
+[2023.04.11-22.09.44:663][636]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank
+[2023.04.11-22.09.44:663][636]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank
+[2023.04.11-22.09.44:665][636]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Tank.SM_WallTank001_Tank as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_222
+[2023.04.11-22.09.47:349][791]Cmd: DELETE
+[2023.04.11-22.09.47:349][791]Cmd: ACTOR DELETE
+[2023.04.11-22.09.47:355][791]LogEditorActor: Deleted Actor: StaticMeshActor
+[2023.04.11-22.09.47:400][791]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2023.04.11-22.09.47:404][791]LogEditorActor: Deleted 1 Actors (0.054 secs)
+[2023.04.11-22.09.49:881][939]LogStaticMesh: Display: Building static mesh SM_WallTank001_Water...
+[2023.04.11-22.09.49:884][939]LogStaticMesh: Built static mesh [0.00s] /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water
+[2023.04.11-22.09.49:935][939]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water
+[2023.04.11-22.09.49:935][939]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water
+[2023.04.11-22.09.49:935][939]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_223
+[2023.04.11-22.09.50:907][995]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water
+[2023.04.11-22.09.50:907][995]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water
+[2023.04.11-22.09.50:909][995]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank04/SM_WallTank001_Water.SM_WallTank001_Water as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_224
+[2023.04.11-22.09.52:496][ 86]Cmd: DELETE
+[2023.04.11-22.09.52:496][ 86]Cmd: ACTOR DELETE
+[2023.04.11-22.09.52:503][ 86]LogEditorActor: Deleted Actor: StaticMeshActor
+[2023.04.11-22.09.52:550][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2023.04.11-22.09.52:553][ 86]LogEditorActor: Deleted 1 Actors (0.057 secs)
+[2023.04.11-22.09.59:638][506]LogStaticMesh: Display: Building static mesh SM_Tank-4pc_UShape_Glass...
+[2023.04.11-22.09.59:640][506]LogStaticMesh: Display: Building static mesh SM_Tank-4pc_UShape_ChamferBox002...
+[2023.04.11-22.09.59:650][506]LogStaticMesh: Display: Building static mesh SM_Tank-4pc_UShape_ChamferBox004...
+[2023.04.11-22.09.59:673][506]LogStaticMesh: Built static mesh [0.04s] /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass
+[2023.04.11-22.09.59:708][506]LogStaticMesh: Built static mesh [0.07s] /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002
+[2023.04.11-22.09.59:721][506]LogStaticMesh: Built static mesh [0.07s] /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004
+[2023.04.11-22.09.59:782][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002
+[2023.04.11-22.09.59:782][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002
+[2023.04.11-22.09.59:783][507]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_225
+[2023.04.11-22.09.59:783][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004
+[2023.04.11-22.09.59:783][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004
+[2023.04.11-22.09.59:784][507]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_226
+[2023.04.11-22.09.59:785][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass
+[2023.04.11-22.09.59:785][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass
+[2023.04.11-22.09.59:785][507]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_227
+[2023.04.11-22.09.59:785][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands
+[2023.04.11-22.09.59:785][507]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands
+[2023.04.11-22.09.59:786][507]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_228
+[2023.04.11-22.09.59:790][507]LogStaticMesh: Display: Building static mesh SM_Tank-4pc_UShape_Sands...
+[2023.04.11-22.09.59:803][507]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands) ...
+[2023.04.11-22.09.59:979][507]LogStaticMesh: Built static mesh [0.19s] /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands
+[2023.04.11-22.10.00:671][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002
+[2023.04.11-22.10.00:671][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002
+[2023.04.11-22.10.00:673][540]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox002.SM_Tank-4pc_UShape_ChamferBox002 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_229
+[2023.04.11-22.10.00:687][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004
+[2023.04.11-22.10.00:687][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004
+[2023.04.11-22.10.00:687][540]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_ChamferBox004.SM_Tank-4pc_UShape_ChamferBox004 as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_230
+[2023.04.11-22.10.00:700][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass
+[2023.04.11-22.10.00:700][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass
+[2023.04.11-22.10.00:700][540]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Glass.SM_Tank-4pc_UShape_Glass as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_231
+[2023.04.11-22.10.00:713][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands
+[2023.04.11-22.10.00:713][540]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands
+[2023.04.11-22.10.00:714][540]LogActorFactory: Actor Factory spawned StaticMesh /Game/AquariumPro/Meshes/TankParts/Tank05/SM_Tank-4pc_UShape_Sands.SM_Tank-4pc_UShape_Sands as actor: StaticMeshActor /Game/Level/MainMap.MainMap:PersistentLevel.StaticMeshActor_232
+[2023.04.11-22.10.34:019][491]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.10.34:084][491]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.10.34:135][491]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2023.04.11-22.10.34:182][491]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.10.34:183][491]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap4E4F6CE0478ADA19AA4EDAB4192CF05E.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.10.34:198][491]LogFileHelpers: Saving map 'MainMap' took 0.113
+[2023.04.11-22.10.34:210][491]LogFileHelpers: InternalPromptForCheckoutAndSave took 191 ms (total: 18.0 sec)
+[2023.04.11-22.10.34:218][491]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.10.34:218][491]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.10.53:717][637]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.10.53:791][637]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Level/MainMap" FILE="../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2023.04.11-22.10.53:843][637]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2023.04.11-22.10.53:895][637]LogSavePackage: Moving output files for package: /Game/Level/MainMap
+[2023.04.11-22.10.53:896][637]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MainMap72149675425817C46C174896E3B9DB91.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/Level/MainMap.umap'
+[2023.04.11-22.10.53:911][637]LogFileHelpers: Saving map 'MainMap' took 0.121
+[2023.04.11-22.10.53:920][637]LogFileHelpers: InternalPromptForCheckoutAndSave took 202 ms (total: 18.2 sec)
+[2023.04.11-22.10.53:927][637]AssetCheck: New page: Asset Save: MainMap
+[2023.04.11-22.10.53:927][637]LogContentValidation: Display: Validating /Script/Engine.World /Game/Level/MainMap.MainMap
+[2023.04.11-22.13.34:650][194]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2023.04.11-22.13.34:652][194]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2023.04.11-22.13.34:780][194]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2023.04.11-22.13.34:831][194]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2023.04.11-22.13.34:833][194]LogSavePackage: Moving output files for package: /Game/AquariumPro/Materials/MI_Water_Clean_Inst_2
+[2023.04.11-22.13.34:834][194]LogSavePackage: Moving '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Saved/MI_Water_Clean_Inst_26F3EB40F456C6879C179FE8EEE124628.tmp' to '../../../../../../Users/david/Documents/Unreal Projects/cs415finalproject/Content/AquariumPro/Materials/MI_Water_Clean_Inst_2.uasset'
+[2023.04.11-22.13.34:849][194]LogFileHelpers: InternalPromptForCheckoutAndSave took 196 ms (total: 18.4 sec)
+[2023.04.11-22.13.34:857][194]AssetCheck: New page: Asset Save: MI_Water_Clean_Inst_2
+[2023.04.11-22.13.34:857][194]LogContentValidation: Display: Validating /Script/Engine.MaterialInstanceConstant /Game/AquariumPro/Materials/MI_Water_Clean_Inst_2.MI_Water_Clean_Inst_2
