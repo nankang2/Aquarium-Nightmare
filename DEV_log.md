@@ -38,3 +38,8 @@ Nan Kang:
 1.2 show "lost page" if page is not found
 1.3 flip audio
 1.4 pick up pages
+
+2023/4/11
+Nan Kang:
+1. Add info panel puzzle
+1.1 be able to remove and delete holding item when it is consumed
