@@ -1,1 +1,14 @@
-[0403/181108.614:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[0412/183614.306:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 127
+[0412/183614.306:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 102 to 125
+[0412/183614.306:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 104 to 124
+[0412/183614.306:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 106 to 123
+[0412/183614.306:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 110 to 122
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 103 to 121
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 105 to 120
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 111 to 119
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 1 to 14
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 3 to 13
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 5 to 12
+[0412/183614.307:WARNING:used_ids.h(55)] Duplicate id found. Reassigning from 6 to 11
+[0412/183614.308:ERROR:audio_rtp_receiver.cc(88)] AudioRtpReceiver::OnSetVolume: No audio channel exists.
+[0412/183759.160:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
