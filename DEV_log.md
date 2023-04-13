@@ -43,3 +43,18 @@ Nan Kang:
 Nan Kang:
 1. Add info panel puzzle
 1.1 be able to remove and delete holding item when it is consumed
+
+2023/4/12
+Nan Kang:
+1. Add puzzle: drawer with lock
+2. Inventory Debug:
+2.1 BUG(solved): item with simulated physics cannot attach to camera
+
+2023/4/13
+Nan Kang:
+1. add 2 type of prompt trigger box
+2. solve drawer issue(Journal will drop off when open the drawer too fast)
+2.1 Add colider to both sides of the drawer
+3. Update journal paper models.
+4. Add lab lock
+5. Link dialogue box
