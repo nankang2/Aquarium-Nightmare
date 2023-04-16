@@ -58,3 +58,10 @@ Nan Kang:
 3. Update journal paper models.
 4. Add lab lock
 5. Link dialogue box
+
+2023/4/15
+Nan Kang:
+1. Construct a CD player
+1.1 Set Item CD1 
+1.2 Set password system to CD player
+1.3 Set placing CD motion
