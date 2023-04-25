@@ -1,6 +1,15 @@
-2023/04/12-18:36:18.515 3b84 Creating DB C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb since it was missing.
-2023/04/12-18:36:18.522 3b84 Reusing MANIFEST C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
-2023/04/12-18:36:58.547 4180 Level-0 table #5: started
-2023/04/12-18:36:58.552 4180 Level-0 table #5: 7958 bytes OK
-2023/04/12-18:36:58.553 4180 Delete type=0 #3
-2023/04/12-18:36:58.554 4180 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2023/04/25-16:58:37.779 c890 Reusing MANIFEST C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2023/04/25-16:58:37.779 c890 Recovering log #7
+2023/04/25-16:58:37.779 c890 Reusing old log C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/000007.log 
+2023/04/25-16:59:20.607 ebf8 Level-0 table #12: started
+2023/04/25-16:59:20.611 ebf8 Level-0 table #12: 8908 bytes OK
+2023/04/25-16:59:20.612 ebf8 Delete type=0 #7
+2023/04/25-16:59:20.613 ebf8 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2023/04/25-16:59:20.613 ebf8 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x1f\x04\x03\x01\x06\x00Q\x00U\x00E\x00U\x00E\x00D\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\xe0L\xe7\x7fwxB\x00\x03\x00\x00\x00\x00\x00\x00\x10@' @ 241 : 1
+2023/04/25-16:59:20.613 ebf8 Compacting 1@1 + 1@2 files
+2023/04/25-16:59:20.623 ebf8 Generated table #13@1: 42 keys, 2484 bytes
+2023/04/25-16:59:20.623 ebf8 Compacted 1@1 + 1@2 files => 2484 bytes
+2023/04/25-16:59:20.624 ebf8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2023/04/25-16:59:20.624 ebf8 Delete type=2 #9
+2023/04/25-16:59:20.624 ebf8 Delete type=2 #12
+2023/04/25-16:59:20.625 ebf8 Manual compaction at level-1 from '\x00\x02\x01\x1f\x04\x03\x01\x06\x00Q\x00U\x00E\x00U\x00E\x00D\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\xe0L\xe7\x7fwxB\x00\x03\x00\x00\x00\x00\x00\x00\x10@' @ 241 : 1 .. (end); will stop at (end)

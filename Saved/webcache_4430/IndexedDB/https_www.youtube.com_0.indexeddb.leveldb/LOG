@@ -1,15 +1,3 @@
-2023/04/12-18:37:00.878 3b84 Reusing MANIFEST C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
-2023/04/12-18:37:00.879 3b84 Recovering log #4
-2023/04/12-18:37:00.879 3b84 Reusing old log C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/000004.log 
-2023/04/12-19:22:59.954 3c0c Level-0 table #8: started
-2023/04/12-19:22:59.957 3c0c Level-0 table #8: 6655 bytes OK
-2023/04/12-19:22:59.960 3c0c Delete type=0 #4
-2023/04/12-19:22:59.960 3c0c Manual compaction at level-0 from (begin) .. (end); will stop at (end)
-2023/04/12-19:22:59.961 3c0c Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\xe0L\xe7\x7fwxB\x00\x03\x00\x00\x00\x00\x00\x00\x10@' @ 211 : 1
-2023/04/12-19:22:59.961 3c0c Compacting 1@1 + 1@2 files
-2023/04/12-19:22:59.968 3c0c Generated table #9@1: 41 keys, 2411 bytes
-2023/04/12-19:22:59.968 3c0c Compacted 1@1 + 1@2 files => 2411 bytes
-2023/04/12-19:22:59.970 3c0c compacted to: files[ 0 0 1 0 0 0 0 ]
-2023/04/12-19:22:59.971 3c0c Delete type=2 #5
-2023/04/12-19:22:59.971 3c0c Delete type=2 #8
-2023/04/12-19:22:59.971 3c0c Manual compaction at level-1 from '\x00\x02\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\xe0L\xe7\x7fwxB\x00\x03\x00\x00\x00\x00\x00\x00\x10@' @ 211 : 1 .. (end); will stop at (end)
+2023/04/25-16:59:21.803 806c Reusing MANIFEST C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2023/04/25-16:59:21.804 806c Recovering log #11
+2023/04/25-16:59:21.804 806c Reusing old log C:/Users/david/Documents/Unreal Projects/cs415finalproject/Saved/webcache_4430\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/000011.log 
